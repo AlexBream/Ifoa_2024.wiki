@@ -9,3 +9,7 @@
 Questo testo è per descrivere le istruzioni per utilizzare il software
 
 ![Demo Image](https://github.com/user-attachments/assets/f63bd2af-06ab-48d0-9b68-b9410fb70b18)
+
+[Google](https://google.com)
+
+[Support Info](mailto:info@support.com)
